@@ -1,3 +1,4 @@
+# HISTORICAL
 # Maintainer: John Bergqvist <johnlbergqvist@gmail.com>
 # Contributor: pvdp <pvdp@email.com>
 # Contributor: Taijian <taijian@posteo.de>
@@ -6,15 +7,14 @@
 
 pkgbase=mythplugins
 pkgname=('mythplugins-mytharchive'
-         'mythplugins-mythbrowser'
          'mythplugins-mythgame'
          'mythplugins-mythmusic'
          'mythplugins-mythnetvision'
          'mythplugins-mythnews'
          'mythplugins-mythweather'
          'mythplugins-mythzoneminder')
-pkgver=36.0.r13.gababe58
-pkgrel=1
+pkgver=35.0.r55.gcf1312c
+pkgrel=3
 pkgdesc="Official plugins for MythTV (Stable '-fixes' branch)"
 arch=('x86_64')
 url="https://www.mythtv.org/"
@@ -27,7 +27,7 @@ makedepends=('mythtv'
              'mariadb-libs'
              'libzip' 'flac' 'libvorbis' 'lame' 'libcdio-paranoia'
              'libdiscid' 'libmusicbrainz5' 'libcoverart')
-source=("git+https://github.com/MythTV/mythtv#branch=fixes/36")
+source=("git+https://github.com/MythTV/mythtv#branch=fixes/35")
 sha256sums=('SKIP')
 
 pkgver() {
@@ -48,14 +48,6 @@ package_mythplugins-mytharchive() {
   depends=('dvdauthor' 'dvd+rw-tools' 'mythtv' 'python-lxml' 'python-mysqlclient' 'python-pillow')
 
   cd "$srcdir/mythtv/$pkgbase/mytharchive"
-  make INSTALL_ROOT="$pkgdir" install
-}
-
-package_mythplugins-mythbrowser() {
-  pkgdesc="Mini web browser for MythTV"
-  depends=('mythtv')
-
-  cd "$srcdir/mythtv/$pkgbase/mythbrowser"
   make INSTALL_ROOT="$pkgdir" install
 }
 

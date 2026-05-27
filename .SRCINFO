@@ -1,7 +1,7 @@
 pkgbase = mythplugins
 	pkgdesc = Official plugins for MythTV (Stable '-fixes' branch)
-	pkgver = 36.0.r13.gababe58
-	pkgrel = 1
+	pkgver = 35.0.r55.gcf1312c
+	pkgrel = 3
 	url = https://www.mythtv.org/
 	arch = x86_64
 	license = GPL
@@ -28,7 +28,7 @@ pkgbase = mythplugins
 	makedepends = libdiscid
 	makedepends = libmusicbrainz5
 	makedepends = libcoverart
-	source = git+https://github.com/MythTV/mythtv#branch=fixes/36
+	source = git+https://github.com/MythTV/mythtv#branch=fixes/35
 	sha256sums = SKIP
 
 pkgname = mythplugins-mytharchive
@@ -39,10 +39,6 @@ pkgname = mythplugins-mytharchive
 	depends = python-lxml
 	depends = python-mysqlclient
 	depends = python-pillow
-
-pkgname = mythplugins-mythbrowser
-	pkgdesc = Mini web browser for MythTV
-	depends = mythtv
 
 pkgname = mythplugins-mythgame
 	pkgdesc = Game emulator plugin for MythTV
