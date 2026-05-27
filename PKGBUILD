@@ -1,4 +1,5 @@
-# Maintainer: John Bergqvist <johnlbergqvist@gmail.com>
+# Historical
+# Contributor: John Bergqvist <johnlbergqvist@gmail.com>
 # Contributor: pvdp <pvdp@email.com>
 # Contributor: Taijian <taijian@posteo.de>
 # Contributor: Jonathan Conder <jonno.conder@gmail.com>
@@ -13,7 +14,7 @@ pkgname=('mythplugins-mytharchive'
          'mythplugins-mythnews'
          'mythplugins-mythweather'
          'mythplugins-mythzoneminder')
-pkgver=36.0.r13.gababe58
+pkgver=36.0.r25.gd75e183
 pkgrel=1
 pkgdesc="Official plugins for MythTV (Stable '-fixes' branch)"
 arch=('x86_64')
